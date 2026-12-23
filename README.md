@@ -1,4 +1,4 @@
-# Set Akkam · സെറ്റ് ആക്കാം
+# Setaakkam · സെറ്റ് ആക്കാം
 
 Track shared expenses, split bills equally and see who owes whom in English or Malayalam. Set Akkam runs locally in your browser on mobile or desktop.
 
